@@ -25,8 +25,7 @@ public class PasswordGenerator {
 
         StringBuilder characterPool = new StringBuilder();
         if (useLowercase) characterPool.append(LOWERCASE);
-        if (useUppercase) characterPool.append(UPPPERCASE); // Oops, deliberate typo in logic to fix: UPPERCASE
-        // Let's write it correctly
+        // Fixed typo
         if (useUppercase) characterPool.append(UPPERCASE);
         if (useNumbers) characterPool.append(NUMBERS);
         if (useSymbols) characterPool.append(SYMBOLS);
